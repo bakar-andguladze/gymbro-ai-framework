@@ -1,0 +1,15 @@
+# file-name | title as it appears in the PDF body | heading to use in the .md
+prologue      | Prologue: Fasting to Find Your Best Self
+chapter-1     | Fasting is Only in Your Head                    | Chapter 1: Fasting is Only in Your Head
+chapter-2     | Enlisting Your Molecular Machines               | Chapter 2: Enlisting Your Molecular Machines
+chapter-3     | Many Stages and Many Styles of Fasting          | Chapter 3: Many Stages and Many Styles of Fasting
+chapter-4     | Fast for Long Life                              | Chapter 4: Fast for Long Life
+chapter-5     | Fast for Better Sleep; Sleep for a Better Fast  | Chapter 5: Fast for Better Sleep; Sleep for a Better Fast
+chapter-6     | Fast for Fitness and Strength                   | Chapter 6: Fast for Fitness and Strength
+chapter-7     | Fast for Mental and Spiritual Health            | Chapter 7: Fast for Mental and Spiritual Health
+chapter-8     | Supplements to Fine-Tune Your Body              | Chapter 8: Supplements to Fine-Tune Your Body
+chapter-9     | It's a Little Different for Women               | Chapter 9: It's a Little Different for Women
+chapter-10    | Fast Every Way: A How-to Guide                  | Chapter 10: Fast Every Way: A How-to Guide
+conclusion    | Conclusion: Fast in Peace
+-             | Acknowledgments
+-             | Notes
